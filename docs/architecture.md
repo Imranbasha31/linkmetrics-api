@@ -24,4 +24,4 @@
 | Model | `ShortLink`, `ClickEvent` | JPA entities |
 | Util | `Base62Codec` | ID to short-code conversion |
 
-Interactive version: https://gitdiagram.com/Imranbasha31/shortlink-api
+Interactive version: https://gitdiagram.com/Imranbasha31/linkmetrics-api
