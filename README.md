@@ -144,3 +144,10 @@ mvn test
 Java backend developer in training: Java, Spring Boot, SQL, REST APIs.
 GitHub: [@Imranbasha31](https://github.com/Imranbasha31) ·
 Portfolio: https://imran-basha-dev-portfolio.vercel.app
+
+## More projects
+
+| Project | Repository | Architecture diagram |
+|---|---|---|
+| LinkMetrics API — URL shortener with custom aliases, expiry and click analytics | [github.com/Imranbasha31/linkmetrics-api](https://github.com/Imranbasha31/linkmetrics-api) | [gitdiagram.com/Imranbasha31/linkmetrics-api](https://gitdiagram.com/Imranbasha31/linkmetrics-api) |
+| HireReady Spring AI — resume vs job-description matcher and interview-question generator | [github.com/Imranbasha31/hireready-spring-ai](https://github.com/Imranbasha31/hireready-spring-ai) | [gitdiagram.com/Imranbasha31/hireready-spring-ai](https://gitdiagram.com/Imranbasha31/hireready-spring-ai) |
