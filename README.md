@@ -6,6 +6,8 @@ URL, get a short code, and track how many times the short link was opened.
 Built as a backend learning project to practise REST API design, layered
 architecture, JPA relationships, validation and clean error handling.
 
+![ShortLink API architecture](docs/architecture.svg)
+
 ## Features
 
 - Create short links from long URLs (`POST /api/links`)
